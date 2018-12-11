@@ -1,3 +1,7 @@
+require(treeio) #latest version from GitHub necessary (implements 'read.astral')
+
+require(ape)
+
 x <- read.astral("Astral_t4.tre")
 
 pp1 <- as.numeric(x[['pp1']])
